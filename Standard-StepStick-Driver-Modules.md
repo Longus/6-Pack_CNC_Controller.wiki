@@ -9,7 +9,7 @@ Trinamic drivers which have been built in **standalone mode** (emulate StepStick
 
 ### Setting the Current
 
-The current is set via potentiometer(✪ why would I do this and how do I figure out what the correct setting is) and the microstepping is set by the MS pins (✪). There are no other configurable items.
+The current is set via potentiometer (the Phillips head near the 'ENABLE' tag). It should be adjusted to ✪ {why would I do this and how do I figure out what the correct setting is} and the microstepping is set by the MS pins (✪). There are no other configurable items.
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/DRV8825-pinout.jpg" width="400">
 

@@ -1,0 +1,40 @@
+
+### Overview
+
+✪
+
+### Setting the Current
+
+{✪NA?}
+
+
+### Setting the [Vcc](https://en.wikipedia.org/wiki/IC_power-supply_pin)(✪) Voltage Jumper
+
+This jumper is located in the center of the controller. It sets the voltage of the signals going to the drivers. It also sets the voltage going to the I2SO(xx) pins of CNC I/O Module #5.
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_182032.jpg" width="400">
+
+These must be set to 3.3V. The drivers send SPI data and optionally stallguard signals back to the ESP32, which requires 3.3V. **Note:** The 3.3V comes from the ESP32, so it may run a bit warmer.
+
+### Setting the TMC5160 Jumper
+
+This jumper is located at the right in the image below. 
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
+
+Place the jumper in the TMC5160 position (closer to the edge of the board with the Stepper Driver Socket contacts, not as shown in the image).
+
+The TMC5160 (lower) position is exclusively for the Trinamic TMC5160 driver, which requires a special voltage on a✪ pins.
+
+### Setting the 'SPI MS' Jumper
+
+This jumper is located at the left in the image below. For the Standard StepStick drivers it routes microstep level signals to the stepper driver sockets. 
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
+
+Place all jumpers in the SPI position.
+
+
+
+
+

@@ -28,7 +28,7 @@ This either routes SPI✪ data or microstep level signals to the stepper driver 
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
 
-Place all jumpers in the MS position. Note: This places the microstepping at the highest value. [See this page for more information on this](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules).
+Place all jumpers in the MS position. Note: This places the microstepping at the highest value.
 
 ### Setting the TMC5160 Jumper
 
@@ -62,7 +62,7 @@ Microstepping on StepStick drivers is controlled by MS1, MS2 and MS3 pins (or si
 - **MS1** This is always high on the 6 Pack (✪ meaning?)
 - **MS2** This is always high on the 6 Pack
 - **MS3**
-  - For High Add **#define USE_STEPSTICK** to your machine definition file
-  - For Low  Do **not** have #define USE_STEPSTICK in your machine definition file. The driver's internal pull down resistors will be used.
+  - For High, add `#define USE_STEPSTICK` to your machine definition file
+  - For Low, do **not** include `#define USE_STEPSTICK` in your machine definition file. The driver's internal pull down resistors will be used.
 
 

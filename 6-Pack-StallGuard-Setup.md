@@ -26,7 +26,7 @@ You also need to make sure all of the other jumpers are set right. The Vcc shoul
 
 This set of 3 jumpers need to be connected to the SPI side. If you are using TMC5160, this jumper needs to be set on the TMC5160 side. It grounds a clock pin for modules that do not do that internally.
 
-### Setting up machine definition definition in firmware 
+### Setting up machine definition definition in firmware
 
 You need to set the Trinamic modes of operation. Use these defined values.
 
@@ -60,7 +60,7 @@ Set the settings below. X is used, but this applies to any axis with
   
 ## Testing and Tuning
 
-  Turn on the display of StallGuard data with **$Report/StallGuard=X**. This will cause StallGuard data to be output to the [USB/Serial](https://github.com/bdring/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) port. It must use the serial port for best speed and timing of the data. The data will look like this. These are 4 readings directly before a stall was detected.
+  Turn on the display of StallGuard data with **$Report/StallGuard=X**. This will cause StallGuard data to be output to the [USB/Serial](https://github.com/Longus/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) port. It must use the serial port for best speed and timing of the data. The data will look like this. These are 4 readings directly before a stall was detected.
 
   ```
   [MSG:X Stallguard 0   SG_Val: 0168   Rate: 00352 mm/min SG_Setting:5]

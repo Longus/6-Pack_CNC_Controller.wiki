@@ -14,7 +14,7 @@ After assembling or changing modules, give one last check for orientation and al
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/04/esp32_1.png" width="250">
 
-The controller uses a plug in ESP32 Dev Kit Module. There is some great information about the module types used with Grbl_ESP32 [here](https://github.com/bdring/Grbl_Esp32/wiki/ESP32-DevKit-Versions#which-devkit). The bottom line is you need a 38 pin, 2 x 19 module with male pins on the bottom side. Row spacing can be 1.0" 1.1" or 1.2". The ESP32 CPU in the module should be the dual core ESP32-WROOM-32D. Espressif calls this Dev Kit module the [ESP32-DevKitC-32D](https://www.mouser.com/ProductDetail/Espressif-Systems/ESP32-DevKitC-32D/?qs=%2Fha2pyFadugghcwsr%252BfCfoiPKVRrwUbD0eThxd%2FUYFY7U8Wh9XQ4LHYEl5esmHGZ)
+The controller uses a plug in ESP32 Dev Kit Module. There is some great information about the module types used with Grbl_ESP32 [here](https://github.com/Longus/Grbl_Esp32/wiki/ESP32-DevKit-Versions#which-devkit). The bottom line is you need a 38 pin, 2 x 19 module with male pins on the bottom side. Row spacing can be 1.0" 1.1" or 1.2". The ESP32 CPU in the module should be the dual core ESP32-WROOM-32D. Espressif calls this Dev Kit module the [ESP32-DevKitC-32D](https://www.mouser.com/ProductDetail/Espressif-Systems/ESP32-DevKitC-32D/?qs=%2Fha2pyFadugghcwsr%252BfCfoiPKVRrwUbD0eThxd%2FUYFY7U8Wh9XQ4LHYEl5esmHGZ)
 
 **Note:** If your enclosure can deal with an external antenna, get that one. The Wifi performance will be significantly better. Here they are at   [Mouser](https://www.mouser.com/ProductDetail/Espressif-Systems/ESP32-DevKitC-32U?qs=%252BEew9%252B0nqrCEVvpkdH%2FG5Q%3D%3D)
 
@@ -34,7 +34,7 @@ Always turn off power and disconnect the USB before installing or removing CNC I
 Power On Check List
 
 - Program the ESP32 for the first time when it is not installed
-- Verify the startup messages via a [USB serial](https://github.com/bdring/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) connection.  
+- Verify the startup messages via a [USB serial](https://github.com/Longus/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) connection.  
 - Are all module in the correct sockets?
 - Are they oriented properly?
 - Is the there any offset on the pins?

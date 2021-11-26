@@ -34,7 +34,7 @@ Socket #2 can be used
 
 ```C++
 // when used in socket #3
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/0-10V-Output-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/0-10V-Output-Module
 #define SPINDLE_TYPE            SpindleType::_10V// default, check actual $Spindle/Type Setting
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26
 #define SPINDLE_FORWARD_PIN     GPIO_NUM_4
@@ -43,7 +43,7 @@ Socket #2 can be used
 
 ```C++
 // when used in socket #4
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/0-10V-Output-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/0-10V-Output-Module
 #define SPINDLE_TYPE            SpindleType::_10V// default, check actual $Spindle/Type Setting
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_14
 #define SPINDLE_FORWARD_PIN     GPIO_NUM_13
@@ -84,7 +84,7 @@ If there is a jumper, make sure it is on the VI side. VR is for a potentiometer 
 Make sure the rotation of the spindle is correct. It is is not, see your manual on how to fix it.
 
 ### Source Files
-- [Github](https://github.com/bdring/6-Pack_CNC_Controller/tree/master/CNC_IO_Modules/0_10V_Spindle)
-- [Schematic](https://github.com/bdring/6-Pack_CNC_Controller/blob/master/CNC_IO_Modules/0_10V_Spindle/V1p1/CNC_Module_10V_Spindle_V1p1.pdf)
+- [Github](https://github.com/Longus/6-Pack_CNC_Controller/tree/master/CNC_IO_Modules/0_10V_Spindle)
+- [Schematic](https://github.com/Longus/6-Pack_CNC_Controller/blob/master/CNC_IO_Modules/0_10V_Spindle/V1p1/CNC_Module_10V_Spindle_V1p1.pdf)
  
 

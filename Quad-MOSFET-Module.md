@@ -17,7 +17,7 @@ The central (2) terminal block is used for the power. The plug in mate can be or
 Here is an example using Module Socket #3.
 ```C++
 // Example Quad MOSFET module in socket #3
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/Quad-MOSFET-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/Quad-MOSFET-Module
 #define COOLANT_MIST_PIN       GPIO_NUM_26
 #define COOLANT_FLOOD_PIN      GPIO_NUM_4 
 #define USER_DIGITAL_PIN_1     GPIO_NUM_16
@@ -27,7 +27,7 @@ Here is an example using Module Socket #3.
 Here is an example using Module Socket #4.
 ```C++
 // Socket #4
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/Quad-MOSFET-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/Quad-MOSFET-Module
 #define COOLANT_MIST_PIN       GPIO_NUM_14
 #define COOLANT_FLOOD_PIN      GPIO_NUM_13
 #define USER_DIGITAL_PIN_0     GPIO_NUM_15  // M62P0 M63P0
@@ -40,7 +40,7 @@ Here is an example using Module Socket #5.
 
 ```C++
 // Example Quad MOSFET module on socket #5
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/Quad-MOSFET-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/Quad-MOSFET-Module
 #define USER_DIGITAL_PIN_0     I2SO(24)
 #define USER_DIGITAL_PIN_1     I2SO(25)
 #define USER_DIGITAL_PIN_2     I2SO(26)

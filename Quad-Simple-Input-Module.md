@@ -4,7 +4,7 @@
 
 
 
-This is a lower cost alternative the "Bulletproof" [4x Input Module](https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module). It uses an R/C filter and a Schmitt trigger to help with noise.
+This is a lower cost alternative the "Bulletproof" [4x Input Module](https://github.com/Longus/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module). It uses an R/C filter and a Schmitt trigger to help with noise.
 
 The switch connectors can be standard 0.1" headers, JST connectors or any 0.1" (2.5mm) pitch 3 pin connectors. Each switch circuit has a positive voltage supply that is jumper selectable for 5V or the primary input voltage (VMot).
 
@@ -20,7 +20,7 @@ Examples
 
 ```C++
 // 4x Switch input module on CNC I/O module Socket #1
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/Quad-Simple-Input-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/Quad-Simple-Input-Module
 #define X_LIMIT_PIN             GPIO_NUM_33
 #define Y_LIMIT_PIN             GPIO_NUM_32
 #define Z_LIMIT_PIN             GPIO_NUM_35
@@ -32,7 +32,7 @@ Examples
 
 ```C++
 // 4x Input Module in Socket #1
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/Quad-Simple-Input-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/Quad-Simple-Input-Module
 #define X_LIMIT_PIN             GPIO_NUM_33
 #define Y_LIMIT_PIN             GPIO_NUM_32
 #define Z_LIMIT_PIN             GPIO_NUM_35
@@ -44,7 +44,7 @@ Examples
 
 ```C++
 // 4x Switch Input module  in socket #2
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/Quad-Simple-Input-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/Quad-Simple-Input-Module
 #define CONTROL_RESET_PIN           GPIO_NUM_2
 #define CONTROL_FEED_HOLD_PIN       GPIO_NUM_25
 #define CONTROL_CYCLE_START_PIN     GPIO_NUM_39
@@ -69,7 +69,7 @@ It cannot be used on CNC I/O Module Socket #5, because those are output only pin
 #define CONTROL_RESET_PIN
 #define CONTROL_FEED_HOLD_PIN
 
-// advanced users only! See https://github.com/bdring/Grbl_Esp32/wiki/Macro-Button-Feature
+// advanced users only! See https://github.com/Longus/Grbl_Esp32/wiki/Macro-Button-Feature
 #define MACRO_BUTTON_1_PIN
 #define MACRO_BUTTON_2_PIN
 #define MACRO_BUTTON_3_PIN
@@ -113,7 +113,7 @@ You can set the defaults in your machine definition with...
 
 ### Where to get one
 
-- [Build your own](https://github.com/bdring/6-Pack_CNC_Controller/tree/main/CNC_IO_Modules/Quad_Input/V1p1)
+- [Build your own](https://github.com/Longus/6-Pack_CNC_Controller/tree/main/CNC_IO_Modules/Quad_Input/V1p1)
 - [Buy on Tindie](https://www.tindie.com/products/33366583/quad-input-cnc-io-module/)
 
 

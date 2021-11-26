@@ -6,7 +6,7 @@ This module is designed to be very robust against noise and voltage spikes on (4
 
 ### Overview
 
-The switches connect to a fully isolated optocoupler. A simple switch completes the circuit from pin 1 to pin 2. This connects the opto's LED to ground and activates the circuit. Simple contact switches can do this and active switches with NPN type circuits can also work. [Here is a good guide to using and debugging switches with Grbl_ESP32](https://github.com/bdring/Grbl_Esp32/wiki/Help-with-Switch-Problems).
+The switches connect to a fully isolated optocoupler. A simple switch completes the circuit from pin 1 to pin 2. This connects the opto's LED to ground and activates the circuit. Simple contact switches can do this and active switches with NPN type circuits can also work. [Here is a good guide to using and debugging switches with Grbl_ESP32](https://github.com/Longus/Grbl_Esp32/wiki/Help-with-Switch-Problems).
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/opto_section.png" width="400">
 
@@ -53,7 +53,7 @@ Examples
 
 ```C++
 // 4x Input Module in Socket #1
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module
 #define X_LIMIT_PIN             GPIO_NUM_33
 #define Y_LIMIT_PIN             GPIO_NUM_32
 #define Z_LIMIT_PIN             GPIO_NUM_35
@@ -65,7 +65,7 @@ Examples
 
 ```C++
 // 4x Switch Input module  in socket #2
-// // https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module
+// // https://github.com/Longus/6-Pack_CNC_Controller/wiki/4x-Switch-Input-module
 #define CONTROL_RESET_PIN           GPIO_NUM_2
 #define CONTROL_FEED_HOLD_PIN       GPIO_NUM_25
 #define CONTROL_CYCLE_START_PIN     GPIO_NUM_39
@@ -90,7 +90,7 @@ It cannot be used on CNC I/O Module Socket #5, because those are output only pin
 #define CONTROL_RESET_PIN
 #define CONTROL_FEED_HOLD_PIN
 
-// advanced users only! See https://github.com/bdring/Grbl_Esp32/wiki/Macro-Button-Feature
+// advanced users only! See https://github.com/Longus/Grbl_Esp32/wiki/Macro-Button-Feature
 #define MACRO_BUTTON_1_PIN
 #define MACRO_BUTTON_2_PIN
 #define MACRO_BUTTON_3_PIN
@@ -137,6 +137,6 @@ You can set the defaults in your machine definition with...
 ```
 
 
-### Source Files 
-[Github Repo](https://github.com/bdring/6-Pack_CNC_Controller/tree/master/CNC_IO_Modules/4x_Opto_Input).
+### Source Files
+[Github Repo](https://github.com/Longus/6-Pack_CNC_Controller/tree/master/CNC_IO_Modules/4x_Opto_Input).
 

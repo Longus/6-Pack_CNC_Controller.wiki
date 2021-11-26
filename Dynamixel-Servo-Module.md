@@ -16,7 +16,7 @@ Power can come from either the controller or externally. The is a switch to sele
 
 ```C++
 // Dynamixel Servo Module In Socket #3
-https://github.com/bdring/6-Pack_CNC_Controller/wiki/Dynamixel-Servo-Module
+https://github.com/Longus/6-Pack_CNC_Controller/wiki/Dynamixel-Servo-Module
 #define DYNAMIXEL_RXD           GPIO_NUM_26
 #define DYNAMIXEL_RTS           GPIO_NUM_4
 #define DYNAMIXEL_TXD           GPIO_NUM_16

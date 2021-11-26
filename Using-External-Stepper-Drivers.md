@@ -37,7 +37,7 @@ You can manually wire the drivers to the sockets. Here are the pinouts for the s
 
 ##### Adapter Boards
 
-You can use [adapter boards](https://github.com/bdring/6-Pack_CNC_Controller/tree/master/External_Driver_Adapter/V0p5) that re-route the signals to the terminal blocks. The drivers will operate with a common signal going to the negative side (default) of the optos or the positive side. Set the jumper on the adapter board for your choice for the common signal (Vcc or Gnd).
+You can use [adapter boards](https://github.com/Longus/6-Pack_CNC_Controller/tree/master/External_Driver_Adapter/V0p5) that re-route the signals to the terminal blocks. The drivers will operate with a common signal going to the negative side (default) of the optos or the positive side. Set the jumper on the adapter board for your choice for the common signal (Vcc or Gnd).
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/common_pin.png" width="400">
 

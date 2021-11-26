@@ -9,7 +9,7 @@ It can be used on Module #2, #3, #4 and number #5.
 Here is an example using Module Socket #3.
 ```C++
 // Example 5V output CNC module in socket #3
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
 #define SPINDLE_TYPE            SpindleType::PWM
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26  // 1st channel
 #define SPINDLE_ENABLE_PIN      GPIO_NUM_4   // 2nd channel
@@ -17,7 +17,7 @@ Here is an example using Module Socket #3.
 #define COOLANT_MIST_PIN        GPIO_NUM_27  // M7 on M9 Off
 ```
 // Example 5V output CNC module in socket #3
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
 #define SPINDLE_TYPE            SpindleType::PWM
 #define SPINDLE_OUTPUT_PIN      GPIO_NUM_26  // 1st channel
 #define SPINDLE_ENABLE_PIN      GPIO_NUM_4   // 2nd channel
@@ -27,7 +27,7 @@ Here is an example using Module Socket #3.
 
 ```C++
 // 5V output CNC module in socket #4
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
 #define SPINDLE_TYPE                SpindleType::PWM
 #define SPINDLE_OUTPUT_PIN          GPIO_NUM_14
 #define SPINDLE_ENABLE_PIN          GPIO_NUM_13 // optional 
@@ -37,7 +37,7 @@ Here is an example using Module Socket #3.
 
 ```C++
 // 5V Output Module in Socket #4
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
 #define USER_DIGITAL_PIN_0      GPIO_NUM_14 //  M62 M63
 #define USER_DIGITAL_PIN_1      GPIO_NUM_13 //  M62 M63
 #define USER_DIGITAL_PIN_2      GPIO_NUM_15 //  M62 M63
@@ -46,7 +46,7 @@ Here is an example using Module Socket #3.
 
 ```C++
 // 5V output CNC module in socket #4
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
 #define COOLANT_MIST_PIN        GPIO_NUM_14 //  M7 on M9 Off
 #define COOLANT_FLOOD_PIN       GPIO_NUM_13 //  M8 on M9 Off
 #define USER_DIGITAL_PIN_0      GPIO_NUM_15 //  M62 P0 (on) M63 P0 (off)
@@ -58,7 +58,7 @@ Here is an example using Module Socket #5. Note: Socket #5 uses shift register p
 
 ```C++
 // Example (4x) 5V Buffer Output on socket #5
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/4x-5V-Buffered-Output-Module
 #define SPINDLE_TYPE            SpindleType::RELAY
 #define SPINDLE_OUTPUT_PIN      I2SO(24) // No PWM
 #define SPINDLE_DIR_PIN         I2SO(25)
@@ -70,5 +70,5 @@ Here is an example using Module Socket #5. Note: Socket #5 uses shift register p
 
 An easy way to safely and easily wire AC voltages is to use an [IOT relay](https://www.adafruit.com/product/2935).
 
-<img src="https://github.com/bdring/6-Pack_CNC_Controller/blob/main/images/iot_relay.png" width="400">
+<img src="https://github.com/Longus/6-Pack_CNC_Controller/blob/main/images/iot_relay.png" width="400">
 

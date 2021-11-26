@@ -5,9 +5,9 @@ The 6 Pack controller attempts to support as many types of stepper motor drivers
 There are a few jumpers you need to set to deal with the different ways the various drivers use the control pins and the voltages they need. The jumpers set some common things across all sockets, so you are somewhat limited in the ability to mix driver types. Check the jumper settings below to see if you can mix the drivers you want.
 
 **Note:** There is more detailed information on each driver type on the Wiki.
-- [Standard StepStick](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules)
+- [Standard StepStick](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules)
 - Trinamic SPI
-- [External](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers)
+- [External](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers)
 
 ### Vcc Voltage Jumper
 
@@ -26,7 +26,7 @@ This jumper is located in the center of the controller. It sets the voltage of t
 This either routes SPI data or microstep level signals to the stepper driver sockets. Note: The MS pins hardwire the drivers to the highest microstep level.
 
 - **Trinamic SPI Drivers** Place all jumpers in the SPI position
-- **All Others** Place all jumpers in the MS position. Note: This places the microstepping at the highest value. [See this page for more information on this](https://github.com/bdring/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules).
+- **All Others** Place all jumpers in the MS position. Note: This places the microstepping at the highest value. [See this page for more information on this](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules).
 
 ### TMC5160 Jumper
 

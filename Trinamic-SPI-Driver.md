@@ -6,7 +6,7 @@ Trinamic SPI Drivers are state of the art stepper motor drivers. The have so man
 
 We recommend the the BigTreeTech brand.
 * TMC2130 Ver 3
-* TMC5160 any version. Note: A few people have seen issues where these motors stop working when set to medium to high current levels. We are trying to get to the bottom of the issue. It does not appear to be a hardware or firmware issue. It is likely one of the dozens of settings. We are not experts on these motors and cannot guarantee full performance from them at this time. [See this note in the Grbl_ESP32 Wiki](https://github.com/bdring/Grbl_Esp32/wiki/Trinamic-TMC5160-Issues)
+* TMC5160 any version. Note: A few people have seen issues where these motors stop working when set to medium to high current levels. We are trying to get to the bottom of the issue. It does not appear to be a hardware or firmware issue. It is likely one of the dozens of settings. We are not experts on these motors and cannot guarantee full performance from them at this time. [See this note in the Grbl_ESP32 Wiki](https://github.com/Longus/Grbl_Esp32/wiki/Trinamic-TMC5160-Issues)
 
 ### Jumper Setup.
 
@@ -22,7 +22,7 @@ Stallguard allows for sensorless stall detection. If a stall is detected it can 
 
 **Important Note:** You cannot use use normal limit switches when the jumpers are installed. The signal from the drivers and the switches will conflict and damage the circuitry. Do not use a CNC I/O Module in socket #1 if X,Y,Z,and/or A are jumpered. Do not a CNC I/O Module in socket #2 if B and/or C are configured for stallguard.
 
-Note: The StallGuard feature requires a lot of tuning for each machine design. It is an advanced subject that we can only offer limited personal support with. It is not for Newbies. [See this page for information](https://github.com/bdring/Grbl_Esp32/wiki/StallGuard-Setup-and-Tuning).
+Note: The StallGuard feature requires a lot of tuning for each machine design. It is an advanced subject that we can only offer limited personal support with. It is not for Newbies. [See this page for information](https://github.com/Longus/Grbl_Esp32/wiki/StallGuard-Setup-and-Tuning).
 
 ### SPI Details
 

@@ -1,6 +1,6 @@
 ### 6 Pack Expansion Connector
 
-<img src="https://github.com/bdring/6-Pack_CNC_Controller/blob/main/images/6_pack_expansion.jpg" width="260">
+<img src="https://github.com/Longus/6-Pack_CNC_Controller/blob/main/images/6_pack_expansion.jpg" width="260">
 
 Version 1.8 added an expansion connector. This connector makes a little more I/O accessible.
 
@@ -10,4 +10,4 @@ If you use a module that does not use all of the pins, you end leaving a few pin
 
 The connector brings out the (4) common pins as well as (4) new I2S, output only, pins. You can take advantage of some of the common pins by placing the module with the fewest I/O, like a relay in socket #4. This will allow you to use the remaining ones.
 
-<img src="https://github.com/bdring/6-Pack_CNC_Controller/blob/main/images/expansion_port_pinout.png" width="600">
+<img src="https://github.com/Longus/6-Pack_CNC_Controller/blob/main/images/expansion_port_pinout.png" width="600">

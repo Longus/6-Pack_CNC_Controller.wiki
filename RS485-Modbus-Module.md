@@ -15,7 +15,7 @@ Ideally use 22-24awg twisted, shielded cable. If that is not available a twisted
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/hy_term.png" width="400">
 
-###  VFD Parameters
+### VFD Parameters
 
 Before using the parameters must be setup per below.
 
@@ -42,7 +42,7 @@ Socket #2 should work...not tested yet. (waiting for V1p1 hardware)
 
 ```C++
 // RS485 Modbus In socket #3
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/RS485-Modbus-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/RS485-Modbus-Module
 #define SPINDLE_TYPE            SpindleType::HUANYANG // default, check actual $Spindle/Type Setting
 #define VFD_RS485_TXD_PIN        GPIO_NUM_26
 #define VFD_RS485_RTS_PIN        GPIO_NUM_4
@@ -51,7 +51,7 @@ Socket #2 should work...not tested yet. (waiting for V1p1 hardware)
 
 ```C++
 // RS485 Modbus In socket #4
-// https://github.com/bdring/6-Pack_CNC_Controller/wiki/RS485-Modbus-Module
+// https://github.com/Longus/6-Pack_CNC_Controller/wiki/RS485-Modbus-Module
 #define SPINDLE_TYPE            SpindleType::HUANYANG // default, check actual $Spindle/Type Setting
 #define VFD_RS485_TXD_PIN        GPIO_NUM_14
 #define VFD_RS485_RTS_PIN        GPIO_NUM_13

@@ -8,7 +8,7 @@
 * [Jumpers](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Stepper-Jumper-Motor-Setup)
 * [Example Machine Definitions](https://github.com/Longus/6-Pack_CNC_Controller/blob/master/machine_defs/6_pack_trinamic_5160_XXYYZ_input1_relay3_V1.h) (will add more as they are created for people)
 
-### Motor Drivers
+### Stepper Motor Drivers
 
 * [Standard Stepper Motor Plugin Drivers](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules)
 * [Trinamic SPI Stepper Drivers](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Trinamic-SPI-Driver)

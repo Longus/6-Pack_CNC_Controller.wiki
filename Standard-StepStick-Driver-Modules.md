@@ -15,7 +15,7 @@ The current is set via potentiometer (the Phillips head near the 'ENABLE' tag in
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/DRV8825-pinout.jpg" width="400">
 
 
-### Setting the Vcc(✪) Voltage Jumper
+### Setting the [Vcc](https://en.wikipedia.org/wiki/IC_power-supply_pin)(✪) Voltage Jumper
 
 This jumper is located in the center of the controller. It sets the voltage of the signals going to the drivers. It also sets the voltage going to the I2SO(xx) pins of CNC I/O Module #5.
 

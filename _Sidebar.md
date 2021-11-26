@@ -1,7 +1,7 @@
 ### Setup
 - [Assembly](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Assembly)
 - [Setup](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Setup)
-- [Jumper Setup](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Stepper-Jumper-Motor-Setup)
+- [Jumper Setup](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Jumper-Setup)
 - [Setting Up Motors](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Setting-Up-Axis-Motors)
 - [Socket Pin Numbering](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Socket-Pin-Number-Mapping)
 - [StallGuard setup](https://github.com/Longus/6-Pack_CNC_Controller/wiki/6-Pack-StallGuard-Setup)

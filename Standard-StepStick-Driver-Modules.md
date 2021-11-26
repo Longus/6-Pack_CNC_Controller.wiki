@@ -1,12 +1,8 @@
-# Standard StepStick Driver Modules
-
-<img src="http://www.buildlog.net/blog/wp-content/uploads/2017/10/20171026_093903.jpg" width="400">
-
-
-
 ### Overview
 
 Standard StepStick (also called Pololu) drivers are the simplest modules. Typical types are the Allegro A4988 and the TI DRV8825, but there are many others. 
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2017/10/20171026_093903.jpg" width="400">
 
 Trinamic drivers which have been built in **standalone mode** (emulate StepSticks) can also be used. 
 

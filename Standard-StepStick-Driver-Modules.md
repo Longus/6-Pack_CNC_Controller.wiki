@@ -17,8 +17,34 @@ The current is set via potentiometer✪ and the microstepping is set by the MS p
 
 
 ### Jumper Setting
+~~~~~~~~~~~~
+### Vcc(✪) Voltage Jumper
 
-- **Vcc Voltage** 3.3V or 5V is OK. The 3.3V comes from the ESP32, so it may run cooler if you use the 5V Vcc.
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_182032.jpg" width="400">
+
+This jumper is located in the center of the controller. It sets the voltage of the signals going to the drivers. It also sets the voltage going to the I2SO(xx) pins of CNC I/O Module #5.
+
+Either 3.3V or 5V is OK. The 3.3V comes from the ESP32, so it may run cooler if you use the 5V Vcc.
+
+### SPI/MS Jumper
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
+
+This either routes SPI✪ data or microstep level signals to the stepper driver sockets. Note: The MS pins hardwire the drivers to the highest microstep level.
+
+Place all jumpers in the MS position. Note: This places the microstepping at the highest value. [See this page for more information on this](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules).
+
+### TMC5160 Jumper
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
+
+Place the jumper in the default position (upper)
+
+The (lower, TMC5160) position is exclusively for the Trinamic TMC5160 driver, which requires a special voltage on a✪ pins.
+
+~~~~~~~~~~~~
+
+
 - **SPI/MS** Place all three jumpers on the MS side
 - **TMC5160** Place jumper on the default (upper) side.
 
@@ -32,9 +58,9 @@ Cooling with a fan and heatsinks on the modules is recommended for these drivers
 
 ### About Microstepping
 
-The **$X/microsteps** type settings, are for SPI drivers only and do not affect these drivers. In order for the 6 Pack to support so many driver types, the ability to set microstepping on StepStick drivers is limited. 
+Microstepping is ✪. The **$X/microsteps** type settings used in ✪, are for SPI drivers only and do not affect these drivers. In order for the 6 Pack to support so many driver types, the ability to set microstepping on StepStick drivers is limited. 
 
-Microstepping on StepStick drivers is controlled by MS1, MS2 and MS3 pins (or similar name).
+Microstepping on StepStick drivers is controlled by MS1, MS2 and MS3 pins (or similar name) and is modified by doing ✪.
 
 - **MS1** This is always high on the 6 Pack (✪ meaning?)
 - **MS2** This is always high on the 6 Pack

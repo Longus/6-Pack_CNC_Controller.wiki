@@ -6,7 +6,11 @@
 
 ### Overview
 
-Standard StepStick (also called Pololu) drivers are the simplest modules. Typical types are the Allegro A4988 and the TI DRV8825, but there are many others. Trinamic drivers built in **standalone mode** (emulate StepSticks) can also be used. The current is set via potentiometer and the microstepping is set by the MS pins. There are no other configurable items.
+Standard StepStick (also called Pololu) drivers are the simplest modules. Typical types are the Allegro A4988 and the TI DRV8825, but there are many others. 
+
+Trinamic drivers which have been built in **standalone mode** (emulate StepSticks) can also be used. 
+
+The current is set via potentiometer✪ and the microstepping is set by the MS pins (✪). There are no other configurable items.
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/DRV8825-pinout.jpg" width="400">
 
@@ -28,9 +32,11 @@ Cooling with a fan and heatsinks on the modules is recommended for these drivers
 
 ### About Microstepping
 
-The **$X/microsteps** type settings, are for SPI drivers only and do not affect these drivers. In order for the 6 Pack to support so many driver types, the ability to set microstepping on StepStick drivers is limited. Microstepping on StepStick drivers is controlled by MS1, MS2 and MS3 pins (or similar name).
+The **$X/microsteps** type settings, are for SPI drivers only and do not affect these drivers. In order for the 6 Pack to support so many driver types, the ability to set microstepping on StepStick drivers is limited. 
 
-- **MS1** This is always high on the 6 Pack
+Microstepping on StepStick drivers is controlled by MS1, MS2 and MS3 pins (or similar name).
+
+- **MS1** This is always high on the 6 Pack (✪ meaning?)
 - **MS2** This is always high on the 6 Pack
 - **MS3**
   - For High Add **#define USE_STEPSTICK** to your machine definition file

@@ -12,7 +12,7 @@ They will come pre-installed but can be changed to a vertical orientation.
 
 ### Install Jumpers
 
-[See this page for jumper information](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Stepper-Jumper-Motor-Setup)
+[See this page for jumper information](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Jumper-Setup)
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/jumpy.png" width="500">
 

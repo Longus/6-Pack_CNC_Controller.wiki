@@ -1,6 +1,9 @@
 # Stepper Jumper Motor Setup
 
-The 6 Pack controller attempts to support as many types of stepper motor drivers as possible. It supports standard StepStick (Pololu) style motors, Trinamic SPI motors and external motor drivers. 
+The 6 Pack controller attempts to support as many types of stepper motor drivers as possible. It supports:
+* standard StepStick (Pololu)
+* Trinamic SPI, and 
+* external motor drivers. 
 
 There are a few jumpers you need to set to deal with the different ways the various drivers use the control pins and the voltages they need. The jumpers set some common things across all sockets, so you are somewhat limited in the ability to mix driver types. Check the jumper settings below to see if you can mix the drivers you want.
 

@@ -56,13 +56,13 @@ To control high current devices.
 
 [Buy on Tindie](https://www.tindie.com/products/33366583/quad-mosfet-cnc-io-module/)
 
-### [OLED Display Module](https://github.com/Longus/Basic_OLED_CNC_IO_MODULE)
+### [OLED Display Module](https://github.com/bdring/Basic_OLED_CNC_IO_MODULE)
 
 Screen to display basic machine status.
 
 {✪broken image link}
 
-<img src="https://github.com/Longus/Basic_OLED_CNC_IO_MODULE/blob/main/images/OLED_Module_1.jpg" width="300">
+<img src="https://github.com/bdring/Basic_OLED_CNC_IO_MODULE/blob/main/images/OLED_Module_1.jpg" width="300">
 
 [Buy on Tindie](https://www.tindie.com/products/33366583/oled-display-cnc-io-module/)
 

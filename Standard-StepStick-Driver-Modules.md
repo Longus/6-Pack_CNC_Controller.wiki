@@ -1,3 +1,4 @@
+
 ### Overview
 
 Standard StepStick (also called Pololu) drivers are the simplest modules. Typical types are the Allegro A4988 and the TI DRV8825, but there are many others. 
@@ -9,7 +10,7 @@ Trinamic drivers which have been built in **standalone mode** (emulate StepStick
 
 ### Setting the Current
 
-The current is set via potentiometer (the Phillips head near the 'ENABLE' tag). It should be adjusted to ✪ {why would I do this and how do I figure out what the correct setting is} and the microstepping is set by the MS pins (✪). There are no other configurable items.
+The current is set via potentiometer (the Phillips head near the 'ENABLE' tag in the below image). It should be adjusted to ✪ {why would I do this and how do I figure out what the correct setting is}.
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/DRV8825-pinout.jpg" width="400">
 
@@ -22,47 +23,45 @@ This jumper is located in the center of the controller. It sets the voltage of t
 
 Either 3.3V or 5V is OK. The 3.3V comes from the ESP32, so it may run cooler if you use the 5V Vcc.
 
-### Setting the SPI/MS Jumper
-
-This either routes SPI✪ data or microstep level signals to the stepper driver sockets. Note: The MS pins hardwire the drivers to the highest microstep level.
-
-<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
-
-Place all jumpers in the MS position. Note: This places the microstepping at the highest value.
-
 ### Setting the TMC5160 Jumper
 
-
-Place the jumper in the default position (upper)
+This jumper is located at the right in the image below. 
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
 
-The (lower, TMC5160) position is exclusively for the Trinamic TMC5160 driver, which requires a special voltage on a✪ pins.
+Place the jumper in the default position (upper, ✪as shown in the image).
 
-✪✪✪
+The TMC5160 (lower) position is exclusively for the Trinamic TMC5160 driver, which requires a special voltage on a✪ pins.
 
+### Setting the 'SPI MS' Jumper
 
-- **SPI/MS** Place all three jumpers on the MS side
-- **TMC5160** Place jumper on the default (upper) side.
+This jumper is located at the left in the image below. For the Standard StepStick drivers it routes microstep level signals to the stepper driver sockets. 
 
-### Installation
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
+
+Place all three jumpers on the MS side. This hardwires the drivers to the highest microstep level.
+
+#### About Microstepping
+
+Microstepping ✪contols the degrees of angle which the motor turns per impulse✪. Microstepping is set by the MS pins (✪what are MS pins?). 
+
+Microstepping on StepStick drivers is controlled by MS1, MS2 and MS3✪what are these names refering to✪ pins (or similar name) and is modified by doing ✪.
+
+- **MS1** This is always high on the 6 Pack (✪ meaning?)
+- **MS2** This is always high on the 6 Pack
+- **MS3** Can be configured in the machine definition file
+  - For High, add `#define USE_STEPSTICK` to the machine definition file
+  - For Low, do **not** include `#define USE_STEPSTICK` in your machine definition file which will cause the driver's internal pull down resistors will be used
+
+The `$X/microsteps` type settings used in ✪, are for SPI drivers only and do not affect Standard StepStick drivers. In order for the 6 Pack to support so many driver types, the ability to set microstepping on StepStick drivers is limited. 
+
+### Installation of the Driver Modules
 
 **Note:** Never plug in a driver when the main power or USB is attached. 
 
 The 6 Pack has a few pins labeled. Match those labels to labels on the drivers when installing. Installing in any other rotation will cause a lot of damage. The motor power can get re-routed to the other parts and destroy the driver and other circuitry on the controller.
 
-Cooling with a fan and heatsinks on the modules is recommended for these drivers or full rated current cannot be used
+Cooling with a fan and heatsinks on the modules is recommended for these drivers or full rated current cannot be used.
 
-### About Microstepping
-
-Microstepping is ✪. The **$X/microsteps** type settings used in ✪, are for SPI drivers only and do not affect these drivers. In order for the 6 Pack to support so many driver types, the ability to set microstepping on StepStick drivers is limited. 
-
-Microstepping on StepStick drivers is controlled by MS1, MS2 and MS3 pins (or similar name) and is modified by doing ✪.
-
-- **MS1** This is always high on the 6 Pack (✪ meaning?)
-- **MS2** This is always high on the 6 Pack
-- **MS3**
-  - For High, add `#define USE_STEPSTICK` to your machine definition file
-  - For Low, do **not** include `#define USE_STEPSTICK` in your machine definition file. The driver's internal pull down resistors will be used.
 
 

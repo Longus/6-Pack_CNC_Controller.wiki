@@ -20,7 +20,7 @@
 - [Relay module](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Relay-Module)
 - [Dynamixel Servo Module](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Dynamixel-Servo-Module)
 - [Prototyping Module](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Prototype-CNC-IO-Module)
-- [OLED](https://github.com/Longus/Basic_OLED_CNC_IO_MODULE)
+- {✪broken link}[OLED](https://github.com/Longus/Basic_OLED_CNC_IO_MODULE)
 
 ### Other
 - [External Stepper Driver Adapters](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers)

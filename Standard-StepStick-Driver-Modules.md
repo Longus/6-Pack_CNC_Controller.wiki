@@ -15,30 +15,28 @@ The current is set via potentiometer(✪ why would I do this and how do I figure
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/DRV8825-pinout.jpg" width="400">
 
 
-
-### Jumper Setting
-
-### Vcc(✪) Voltage Jumper
-
-<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_182032.jpg" width="400">
+### Setting the Vcc(✪) Voltage Jumper
 
 This jumper is located in the center of the controller. It sets the voltage of the signals going to the drivers. It also sets the voltage going to the I2SO(xx) pins of CNC I/O Module #5.
 
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_182032.jpg" width="400">
+
 Either 3.3V or 5V is OK. The 3.3V comes from the ESP32, so it may run cooler if you use the 5V Vcc.
 
-### SPI/MS Jumper
-
-<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
+### Setting the SPI/MS Jumper
 
 This either routes SPI✪ data or microstep level signals to the stepper driver sockets. Note: The MS pins hardwire the drivers to the highest microstep level.
 
-Place all jumpers in the MS position. Note: This places the microstepping at the highest value. [See this page for more information on this](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules).
-
-### TMC5160 Jumper
-
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
 
+Place all jumpers in the MS position. Note: This places the microstepping at the highest value. [See this page for more information on this](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules).
+
+### Setting the TMC5160 Jumper
+
+
 Place the jumper in the default position (upper)
+
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
 
 The (lower, TMC5160) position is exclusively for the Trinamic TMC5160 driver, which requires a special voltage on a✪ pins.
 

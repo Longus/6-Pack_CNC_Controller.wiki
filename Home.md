@@ -25,4 +25,5 @@
   * [List of Existing CNC I/O Modules](https://github.com/Longus/6-Pack_CNC_Controller/wiki/CNC-I-O-Module-List)
 
 ### Programming The Firmware
- - [See the firmware wiki](https://github.com/Longus/Grbl_Esp32/wiki)
+ - See the [Grbl_Esp32 firmware wiki](https://github.com/bdring/Grbl_Esp32/wiki)
+ - See the [FluidNC firmware wiki](https://github.com/bdring/FluidNC/wiki)

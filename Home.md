@@ -3,13 +3,14 @@
 <img src="https://user-images.githubusercontent.com/189677/93836185-74c27500-fc47-11ea-8bed-5d419974c196.jpg" width="600">
 
 ## Basic Setup
-Follow the order shown in the sidebar, for 6-Pack Setup.
+Follow the order shown in the sidebar, under 6-Pack Setup.
+  
 
 ## Choosing Components
 
 ### Software
 
-[Grbl_Esp32 firmware wiki](https://github.com/bdring/Grbl_Esp32/wiki)
+#### Grbl_Esp32 firmware [wiki](https://github.com/bdring/Grbl_Esp32/wiki)
 
 Example Machine Definitions [here](https://github.com/Longus/6-Pack_CNC_Controller/blob/master/machine_defs/) are for reference only. They are not actively maintained, so they may not compile in future versions of Grbl_ESP32.
 
@@ -22,7 +23,7 @@ Machine definitions in the main Grbl_ESP32 repo are maintained and can be used a
 
 You can also ask for help on Slack{✪is this still current, what's the link?} [Discord](https://discord.gg/gfqXM8wueB).
 
-[FluidNC firmware wiki](https://github.com/bdring/FluidNC/wiki)
+#### FluidNC firmware [wiki](https://github.com/bdring/FluidNC/wiki)
 
 ### Power Supply
 
@@ -34,7 +35,7 @@ The recommended voltage is 12VDC - 36VDC (40VDC Max) for version 1.5 and later a
 
 The 6-Pack CNC Controller uses a plug in ESP32 Dev Kit Module. There is some great information about the module types used with Grbl_ESP32 [here](https://github.com/Longus/Grbl_Esp32/wiki/ESP32-DevKit-Versions#which-devkit). The bottom line is you need a 38 pin, 2 x 19 module with male pins on the bottom side. Row spacing can be 1.0" 1.1" or 1.2". The ESP32 CPU in the module should be the dual core ESP32-WROOM-32D. Espressif calls this Dev Kit module the [ESP32-DevKitC-32D](https://www.mouser.com/ProductDetail/Espressif-Systems/ESP32-DevKitC-32D/?qs=%2Fha2pyFadugghcwsr%252BfCfoiPKVRrwUbD0eThxd%2FUYFY7U8Wh9XQ4LHYEl5esmHGZ)
 
-**Note:** If your enclosure can deal with an external antenna, get that one. The Wifi performance will be significantly better. Here they are at   [Mouser](https://www.mouser.com/ProductDetail/Espressif-Systems/ESP32-DevKitC-32U?qs=%252BEew9%252B0nqrCEVvpkdH%2FG5Q%3D%3D)
+**Note:** If your enclosure can deal with an external antenna, get that one{✪name?}. The Wifi performance will be significantly better. Here they are at [Mouser](https://www.mouser.com/ProductDetail/Espressif-Systems/ESP32-DevKitC-32U?qs=%252BEew9%252B0nqrCEVvpkdH%2FG5Q%3D%3D)
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/12/esp32_ant2.png" width="250">
 

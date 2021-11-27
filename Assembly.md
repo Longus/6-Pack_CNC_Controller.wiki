@@ -9,9 +9,9 @@ They will come pre-installed but can be changed to a vertical orientation.
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200823_171119.jpg" width="500">
 
-### Install Module Supports
+### Install CNC I/O Module Supports
 
-Attach the 3D printed module supports using 4 M3x8 self threading screws from the bottom of the board per the picture.
+Attach the (2) 3D printed module supports using 5 M3x8 self threading screws from the bottom of the board per the picture using a 2.5mm Allen wrench.
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200714_125803-scaled.jpg" width="500">
 

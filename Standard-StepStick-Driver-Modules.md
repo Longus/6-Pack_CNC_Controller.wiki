@@ -10,12 +10,12 @@ Trinamic drivers which have been built in **standalone mode** (emulate StepStick
 
 ### Setting the Current
 
-The current is set via potentiometer (the Phillips head near the 'ENABLE' tag in the below image). It should be adjusted to ✪ {why would I do this and how do I figure out what the correct setting is}.
+The current is set via potentiometer (the Phillips head near the 'ENABLE' tag in the below image). It should be adjusted to {✪ why would I do this and how do I figure out what the correct setting is}.
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/DRV8825-pinout.jpg" width="400">
 
 
-### Setting the [Vcc](https://en.wikipedia.org/wiki/IC_power-supply_pin)(✪) Voltage Jumper
+### Setting the [Vcc](https://en.wikipedia.org/wiki/IC_power-supply_pin)✪ Voltage Jumper
 
 This jumper is located in the center of the controller. It sets the voltage of the signals going to the drivers. It also sets the voltage going to the I2SO(xx) pins of CNC I/O Module #5.
 
@@ -29,9 +29,9 @@ This jumper is located at the right in the image below.
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
 
-Place the jumper in the default position (upper, ✪as shown in the image).
+Place the jumper in the 'Default' position (further from the edge of the board with the Stepper Driver Socket contacts, as shown in the image).
 
-The TMC5160 (lower) position is exclusively for the Trinamic TMC5160 driver, which requires a special voltage on a✪ pins.
+The 'TMC5160' position is exclusively for the Trinamic TMC5160 driver, which requires a special voltage on a✪ pins.
 
 ### Setting the 'SPI MS' Jumper
 
@@ -39,13 +39,13 @@ This jumper is located at the left in the image below. For the Standard StepStic
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_181946.jpg" width="400">
 
-Place all three jumpers on the MS side. This hardwires the drivers to the highest microstep level.
+Place all three jumpers on the 'MS' side. This hardwires the drivers to the highest microstep level.
 
 #### About Microstepping
 
-Microstepping ✪contols the degrees of angle which the motor turns per impulse✪. Microstepping is set by the MS pins (✪what are MS pins?). 
+Microstepping ✪controls the degrees of angle which the motor turns per impulse✪. Microstepping is set by the MS pins {✪what are MS pins?}. 
 
-Microstepping on StepStick drivers is controlled by MS1, MS2 and MS3✪what are these names refering to✪ pins (or similar name) and is modified by doing ✪.
+Microstepping on StepStick drivers is controlled by MS1, MS2 and MS3✪{what are these names refering to} pins (or similar name) and is modified by doing ✪.
 
 - **MS1** This is always high on the 6 Pack (✪ meaning?)
 - **MS2** This is always high on the 6 Pack
@@ -55,13 +55,6 @@ Microstepping on StepStick drivers is controlled by MS1, MS2 and MS3✪what are 
 
 The `$X/microsteps` type settings used in ✪, are for SPI drivers only and do not affect Standard StepStick drivers. In order for the 6 Pack to support so many driver types, the ability to set microstepping on StepStick drivers is limited. 
 
-### Installation of the Driver Modules
-
-**Note:** Never plug in a driver when the main power or USB is attached. 
-
-The 6 Pack has a few pins labeled. Match those labels to labels on the drivers when installing. Installing in any other rotation will cause a lot of damage. The motor power can get re-routed to the other parts and destroy the driver and other circuitry on the controller.
-
-Cooling with a fan and heatsinks on the modules is recommended for these drivers or full rated current cannot be used.
 
 
 

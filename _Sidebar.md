@@ -1,3 +1,5 @@
+[Home](https://github.com/Longus/6-Pack_CNC_Controller/wiki)
+
 ---
 ### 6-Pack Setup
 #### Hardware:

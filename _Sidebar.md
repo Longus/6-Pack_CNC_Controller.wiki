@@ -1,3 +1,4 @@
+---
 ### 6-Pack Setup
 #### Hardware:
 - [Tindie Kit Assembly](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Assembly)
@@ -10,6 +11,7 @@
 - [Setting Up Motors](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Setting-Up-Axis-Motors)
 - [Socket Pin Numbering](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Socket-Pin-Number-Mapping)
 - [StallGuard Setup](https://github.com/Longus/6-Pack_CNC_Controller/wiki/6-Pack-StallGuard-Setup)
+---
 
 ### Stepper Driver Modules
 - Modules:

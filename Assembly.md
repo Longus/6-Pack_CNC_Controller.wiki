@@ -15,10 +15,3 @@ Attach the (2) 3D printed module supports using 5 M3x8 self threading screws fro
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200714_125803-scaled.jpg" width="500">
 
-
-### Install Jumpers
-
-[See this page for jumper information](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Jumper-Setup)
-
-<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/jumpy.png" width="500">
-

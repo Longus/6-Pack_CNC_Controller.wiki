@@ -41,6 +41,8 @@ The 6-Pack CNC Controller uses a plug in ESP32 Dev Kit Module. There is some gre
 
 ### Stepper Motor Drivers
 
+Full rated current for these drivers cannot be used, unless cooling with a fan and module heatsinks are utilized.
+
 * [Standard Stepper Motor Plugin Drivers](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules)
 * [Trinamic SPI Stepper Drivers](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Trinamic-SPI-Driver)
 * [External Drivers](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers)

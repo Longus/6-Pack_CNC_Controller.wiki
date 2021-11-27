@@ -1,40 +1,41 @@
-# Be Careful and Check Your Work
+## Install the Firmware
+
+Do this before installing the ESP32 Dev Module in the 6-Pack CNC Controller.
+
+  - See the [Grbl_Esp32 firmware wiki](https://github.com/bdring/Grbl_Esp32/wiki)
+  - See the [FluidNC firmware wiki](https://github.com/bdring/FluidNC/wiki)
+
+## Be Careful and Check Your Work
 
 The 6 Pack is designed to be robust in operation, but you need to be careful when assembling it. A few thing can cause irreparable damage.
+- Disconnect the Power Supply, and any USB connection to the ESP32
+- **Do not install a module while power is on**, either main power, or the ESP32 is connected via USB
 
--  **Installing Stepper Driver Modules backwards or offset by one pin** This causes the high current and high voltage of the input power supply to be routed to places that cannot handle it, which will probably break just about everything
-- **Installing ESP32 backwards or offset by one pin** This will likely break the ESP32 and possibly damage other items
-- **Hooking up main power backwards** This will break just about everything
-- **Installing CNC I/O Modules offset by one pin** This will likely break the module and could damage the ESP32
-- **Installing parts while powered** Do not install a module while main power is on or the ESP32 via USB
+## Install the Modules
 
-After assembling or changing modules, give one last check for orientation and alignment. Apply main power first and USB (if you are using it) second.
+1. Install the ESP32 Dev Module
 
-## ESP32 Dev Kit
+  - Ensure the module is **not backwards or offset** by one pin (this will likely break the ESP32 and possibly damage other items)
 
-<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/04/esp32_1.png" width="250">
+2. Install the Stepper Driver Modules
 
-The 6-Pack CNC Controller uses a plug in ESP32 Dev Kit Module. There is some great information about the module types used with Grbl_ESP32 [here](https://github.com/Longus/Grbl_Esp32/wiki/ESP32-DevKit-Versions#which-devkit). The bottom line is you need a 38 pin, 2 x 19 module with male pins on the bottom side. Row spacing can be 1.0" 1.1" or 1.2". The ESP32 CPU in the module should be the dual core ESP32-WROOM-32D. Espressif calls this Dev Kit module the [ESP32-DevKitC-32D](https://www.mouser.com/ProductDetail/Espressif-Systems/ESP32-DevKitC-32D/?qs=%2Fha2pyFadugghcwsr%252BfCfoiPKVRrwUbD0eThxd%2FUYFY7U8Wh9XQ4LHYEl5esmHGZ)
+  - Ensure the module is **not backwards or offset** by one pin (this causes the high current and high voltage of the input power supply to be routed to places that cannot handle it, which will probably break just about everything)
+  - Install the heat sinks
 
-**Note:** If your enclosure can deal with an external antenna, get that one. The Wifi performance will be significantly better. Here they are at   [Mouser](https://www.mouser.com/ProductDetail/Espressif-Systems/ESP32-DevKitC-32U?qs=%252BEew9%252B0nqrCEVvpkdH%2FG5Q%3D%3D)
+3. Install the CNC I/O Modules
 
+  - Ensure the module is **not offset** by one pin (this will likely break the module and could damage the esp32)
+  - Secure each module with (1) M3x8 self threading screw from the top using a 2.5mm Allen wrench
 
-<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/12/esp32_ant2.png" width="250">
+4. Hook Up the Main Power
+  - Disconnect the Power Supply from the mains electricity
+  - Connect the Power Supply to the 6-Pack CNC Controller ensuring the main **power is not backwards** (this will break just about everything)
 
-## Power Supply
-
-The recommended voltage is 12VDC - 36VDC (40VDC Max) for version 1.5 and later and 12VDC - 24VDC (28VDC Max) for earlier versions. Current should be rated for whatever your stepper drivers will need plus about 1A extra for the rest of the electronics.
-
-## Installing Modules
-
-Always turn off power and disconnect the USB before installing or removing CNC I/O Modules and Stepper Driver Modules. Make sure the modules are aligned and oriented correctly. A module off by one pin or rotated can do a lot of permanent damage. Double check before applying power. 
-
-**Again: An improperly insert module can destroy everything!**
-
-# Power On Check List
+## Pre Power-On Check List
 
 - Program the ESP32 for the first time while it is not installed in the 6-Pack CNC Controller
 - Verify the startup messages via a [USB serial](https://github.com/Longus/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) connection.  
+- After assembling or changing modules, give one last check for orientation and alignment.  
 - Are all module in the correct sockets?
 - Are they oriented properly?
 - Is the there any offset on the pins?
@@ -44,4 +45,4 @@ Always turn off power and disconnect the USB before installing or removing CNC I
 - Is the main power within the voltage spec?
 - Are the +/- wires in the right orientation?
 - Apply main power first
-- Install USB second
+- Install USB (if you are using it) second

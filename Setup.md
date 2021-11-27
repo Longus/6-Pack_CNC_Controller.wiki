@@ -14,11 +14,15 @@ The 6 Pack is designed to be robust in operation, but you need to be careful whe
 ## Install the Modules
 
 1. Install the ESP32 Dev Module
+  - The USB end goes on the board edge side
+  - There are extra connectors to deal with different width modules
+<img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/esp32attach.png" width="500">
 
   - Ensure the module is **not backwards or offset** by one pin (this will likely break the ESP32 and possibly damage other items)
 
 2. Install the Stepper Driver Modules
 
+  - The 6-Pack has a few pins labeled, match those labels to the labels on the modules when installing
   - Ensure the module is **not backwards or offset** by one pin (this causes the high current and high voltage of the input power supply to be routed to places that cannot handle it, which will probably break just about everything)
   - Install the heat sinks
 

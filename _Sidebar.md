@@ -1,11 +1,15 @@
-### Setup
-- [Assembly](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Assembly)
-- [Setup](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Setup)
+### 6-Pack Setup
+#### Hardware:
+- [Tindie Kit Assembly](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Assembly)
+- [Expansion Connector](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Expansion-Connector)
 - [Jumper Setup](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Jumper-Setup)
+- [Installing Modules](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Setup)
+#### Software:
+- [Grbl_Esp32 Firmware wiki](https://github.com/bdring/Grbl_Esp32/wiki)
+- [FluidNC Firmware wiki](https://github.com/bdring/FluidNC/wiki)
 - [Setting Up Motors](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Setting-Up-Axis-Motors)
 - [Socket Pin Numbering](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Socket-Pin-Number-Mapping)
-- [StallGuard setup](https://github.com/Longus/6-Pack_CNC_Controller/wiki/6-Pack-StallGuard-Setup)
-- [Expansion connector](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Expansion-Connector)
+- [StallGuard Setup](https://github.com/Longus/6-Pack_CNC_Controller/wiki/6-Pack-StallGuard-Setup)
 
 ### Stepper Driver Modules
 - Modules:
@@ -27,10 +31,14 @@
   - [Relay module](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Relay-Module)
   - [Dynamixel Servo Module](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Dynamixel-Servo-Module)
   - [Prototyping Module](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Prototype-CNC-IO-Module)
-  - {✪broken link}[OLED](https://github.com/Longus/Basic_OLED_CNC_IO_MODULE)
+  - [OLED](https://github.com/dring/Basic_OLED_CNC_IO_MODULE)
 
 ### Other
 - [External Stepper Driver Adapters](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers)
 - [Supported Stepper Drivers](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Supported-Stepper-Drivers)
 - [TMC2209 Stepsticks](https://github.com/Longus/6-Pack_CNC_Controller/wiki/TMC2209-Stepsticks)
 - [Using Pololu TB67S249FTG](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Using-Pololu-TB67S249FTG)
+
+
+
+

@@ -5,7 +5,7 @@
 ### Basic Setup
 
 * [ESP32 and Power Supply](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Setup)
-* [Jumpers](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Stepper-Jumper-Motor-Setup)
+* [Jumpers](https://github.com/Longus/6-Pack_CNC_Controller/wiki/Jumper-Setup)
 * [Example Machine Definitions](https://github.com/Longus/6-Pack_CNC_Controller/blob/master/machine_defs/6_pack_trinamic_5160_XXYYZ_input1_relay3_V1.h) (will add more as they are created for people)
 
 ### Stepper Motor Drivers

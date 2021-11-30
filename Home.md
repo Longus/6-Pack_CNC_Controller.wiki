@@ -25,6 +25,8 @@ You can also ask for help on Slack{✪is this still current, what's the link?} [
 
 #### FluidNC firmware [wiki](https://github.com/bdring/FluidNC/wiki)
 
+This firmware for the ESP32 is a leap forward from Grbl_Esp32, and is currently under intensive development.
+
 ### Power Supply
 
 The recommended voltage is 12VDC - 36VDC (40VDC Max) for version 1.5 and later and 12VDC - 24VDC (28VDC Max) for earlier versions. Current should be rated for whatever your stepper drivers will need plus about 1A extra for the rest of the electronics.

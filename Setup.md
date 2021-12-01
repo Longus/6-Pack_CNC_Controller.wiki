@@ -4,6 +4,7 @@ Do this before installing the ESP32 Dev Module in the 6-Pack CNC Controller.
 
   - See the [Grbl_Esp32 firmware wiki](https://github.com/bdring/Grbl_Esp32/wiki)
   - See the [FluidNC firmware wiki](https://github.com/bdring/FluidNC/wiki)
+    - Newbie Guide to [Set Up FluidNC Using macOS](https://github.com/Longus/FluidNC/wiki/Set-Up-FluidNC-Using-macOS)
 
 ## Be Careful and Check Your Work
 

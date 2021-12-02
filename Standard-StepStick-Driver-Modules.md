@@ -1,5 +1,3 @@
-211202_090613: from [https://github.com/Longus/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules/_edit]
-
 ### Overview
 
 Standard StepStick (also called Pololu) drivers are the simplest modules. Typical types are the Allegro A4988 and the TI DRV8825, but there are many others. 

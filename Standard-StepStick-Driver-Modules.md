@@ -1,3 +1,4 @@
+211202_090613: from [https://github.com/Longus/6-Pack_CNC_Controller/wiki/Standard-StepStick-Driver-Modules/_edit]
 
 ### Overview
 
@@ -22,6 +23,14 @@ This jumper is located in the center of the controller. It sets the voltage of t
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/08/20200806_182032.jpg" width="400">
 
 Either 3.3V or 5V is OK. The 3.3V comes from the ESP32, so it may run cooler if you use the 5V Vcc.
+
+~~~
+NOT SURE THIS APPLIES TO USING StepStick DRIVERS:
+“This will cause all step, direction and enable signals going to the stepper drivers to be 5V.”
+   211202_0909: from [[https://github.com/Longus/6-Pack_CNC_Controller/wiki/Using-External-Stepper-Drivers]]
+~~~
+
+**Note:** The 5V power is derived from the controller's main power input terminal block, so that must always be on when in use, even if the ESP32 is powered via USB.
 
 ### Setting the TMC5160 Jumper
 

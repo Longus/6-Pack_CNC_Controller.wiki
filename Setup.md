@@ -51,3 +51,7 @@ The 6 Pack is designed to be robust in operation, but you need to be careful whe
 - Are the +/- wires in the right orientation?
 - Apply main power first
 - Install USB (if you are using it) second
+
+## Adjust the Voltage Ouput
+
+This [video](https://www.youtube.com/watch?v=89BHS9hfSUk) gives an excellent guide for the DRV8825.
